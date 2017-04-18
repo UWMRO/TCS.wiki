@@ -1,4 +1,4 @@
-# Useful Links
+### Useful Links
 
 [Manastash Ridge Observatory](https://sites.google.com/a/uw.edu/mro/)
 
