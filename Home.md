@@ -4,10 +4,10 @@ Welcome to the TCC wiki!
 
 The Telescope Control Computer (TCC) is a new software control system and observing suite for Manastash Ridge Observatory (MRO) in Ellensberg, WA. It is being developed by the Astronomy Undergraduate Engineering Group (AUEG) at the University of Washington as part of an engineering effort to bring a new auto-guiding system to the observatory. This wiki will provide a user manual for the graphical user interface, Bifrost, as well as a developer manual for further extensibility of the software.
 
-## Progress Update
+### Progress Update
 
-## User Manual
+### User Manual
 
-## Developer Manual
+### Developer Manual
 
  
