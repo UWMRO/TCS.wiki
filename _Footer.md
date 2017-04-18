@@ -1,1 +1,0 @@
-![](http://depts.washington.edu/thehub/wordpress/wp-content/uploads/2016/05/STF_logo-300x147.png)
