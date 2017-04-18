@@ -6,8 +6,8 @@ The Telescope Control Computer (TCC) is a new software control system and observ
 
 ### [Progress Update](https://github.com/UWMRO/TCC/wiki/Progress-Update)
 
-### User Manual
+### [User Manual](https://github.com/UWMRO/TCC/wiki/User-Manual)
 
-### Developer Manual
+### [Developer Manual](https://github.com/UWMRO/TCC/wiki/Developer-Manual)
 
  
