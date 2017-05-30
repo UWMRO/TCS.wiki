@@ -1,3 +1,6 @@
+## Contents
+1. [Introduction](https://github.com/UWMRO/TCC/wiki/User-Manual#Introduction)
+
 ## Introduction
 
 Before we layout proper use of the software for the observer, it is necessary to communicate the hardware and software needed for correct operation.
