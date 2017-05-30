@@ -1,5 +1,6 @@
 ## Contents
 1. [Introduction](https://github.com/UWMRO/TCC/wiki/User-Manual#introduction)
+2. [Initialization](https://github.com/UWMRO/TCC/wiki/User-Manual#initialization)
 
 ## Introduction
 
