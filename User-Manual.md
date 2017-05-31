@@ -20,3 +20,7 @@ The Graphical User Interface for the TCC has been given the name Bifrost. Bifros
 For strict telescope control, Evora has no influence. But for the observer, Evora is a worthwhile mention in this manual. Evora is the Image Acquisition Graphical User Interface (GUI) run on Loki, the left-hand computer in the control room. An observing team will need to use both Bifrost and Evora to collect astronomical data. The Evora GUI controls an Andor CCD Imager (1024 x 1024) and a filter wheel for proper filter selection. The link to the documentation and user manual can be found in the sidebar.
 
 ## Initialization
+
+### Launching the Bifrost Software
+
+The TCC/Bifrost environment is booted by clicking the Bifrost icon on the desktop. The software will take a few moments to load, as it starts the TCC server, gives it some grace period to initialize and then connects the Bifrost client to it. If Bifrost does not load when clicking on the icon, chances are another instance of it is running in the background. If the problem persists after confirming no other Bifrost client is active, consider restarting Heimdall.
