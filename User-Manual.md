@@ -1,6 +1,10 @@
 ## Contents
 1. [Introduction](https://github.com/UWMRO/TCC/wiki/User-Manual#introduction)
-2. [Initialization](https://github.com/UWMRO/TCC/wiki/User-Manual#initialization)
+1. [Initialization](https://github.com/UWMRO/TCC/wiki/User-Manual#initialization)
+    * [Launching the Bifrost Software](https://github.com/UWMRO/TCC/wiki/User-Manual#launching-the-bifrost-software)
+    * [Initializing the Telescope](https://github.com/UWMRO/TCC/wiki/User-Manual#initializing-the-telescope)
+    * [Synchronizing Telescope Coordinates](https://github.com/UWMRO/TCC/wiki/User-Manual#synchronizing-telescope-coordinates)
+
 
 ## Introduction
 
