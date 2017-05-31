@@ -25,7 +25,7 @@ For strict telescope control, Evora has no influence. But for the observer, Evor
 
 The TCC/Bifrost environment is booted by clicking the Bifrost icon on the desktop. The software will take a few moments to load, as it starts the TCC server, gives it some grace period to initialize and then connects the Bifrost client to it. If Bifrost does not load when clicking on the icon, chances are another instance of it is running in the background. If the problem persists after confirming no other Bifrost client is active, consider restarting Heimdall.
 
-![](http://imgur.com/RS6qFcK)
+![](http://i.imgur.com/RS6qFcK.png)
 
 
 ### Initializing the Telescope
