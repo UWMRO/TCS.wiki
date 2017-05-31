@@ -27,7 +27,7 @@ The TCC/Bifrost environment is booted by clicking the Bifrost icon on the deskto
 
 ![](http://i.imgur.com/RS6qFcK.png)
 
-On boot, you will be greeted with this screen which is the primary Telescope Control tab. Notice that most of the buttons are faded out, they will become functional once the telescope has been properly initialized.
+On boot, you will be greeted with this screen, the primary Telescope Control tab. Notice that most of the buttons are faded out, they will become functional once the telescope has been properly initialized.
 
 
 ### Initializing the Telescope
