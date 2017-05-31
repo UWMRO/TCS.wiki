@@ -26,7 +26,7 @@ The TCC/Bifrost environment is booted by clicking the Bifrost icon on the deskto
 
 ![The Telescope Control Tab](http://i.imgur.com/RS6qFcK.png)
 
-On boot, you will be greeted with this screen, the _Telescope Control_ tab. Notice that most of the buttons are faded out, they will become functional once the telescope has been properly initialized.
+On boot, you will be greeted with this screen, the _Telescope Control_ tab. The _Telescope Control_ screen keeps track of relevant position and time quantities for observing and allows users to perform important actions such as Slewing, Jogging, Tracking, Pointing and Focusing. An important mention is the red _Emergency Stop_ button. If the telescope is ever moving in a way that is dangerous to the user or the telescope, the _Emergency Stop_ will cut any motor movement and force a stop of the telescope. If you ever press this, a full restart of Heimdall will be required. Notice that most of the buttons are faded out, they will become functional once the telescope has been properly initialized.
 
 
 ### Initializing the Telescope
@@ -35,4 +35,4 @@ The first thing that should be done when using the Bifrost software is to initia
 
 ![](http://i.imgur.com/UpZGYiL.png)
 
-Shown above is the _Initialization_ screen. To initialize the telescope, click the _Initialize Telescope Systems_ button in the _Telescope Slewing_ block. This begins crucial processes, allowing Bifrost to send and receive information from the telescope as well as allowing the hand paddles to control telescope movement.
+Shown above is the _Initialization_ screen. To initialize the telescope, click the _Initialize Telescope Systems_ button in the _Telescope Slewing_ block. This begins crucial processes, allowing Bifrost to send and receive information from the telescope as well as allowing the hand paddles to control telescope movement. Notice that on the _Telescope Control_ screen, Bifrost is now tracking multiple quantities in the _Telescope Status_ block. Additionally, many of the buttons throughout Bifrost have now be enabled.
