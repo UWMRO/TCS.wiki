@@ -35,4 +35,6 @@ The first thing that should be done when using the Bifrost software is to initia
 
 ![](http://i.imgur.com/UpZGYiL.png)
 
-Shown above is the _Initialization_ screen. To initialize the telescope, click the _Initialize Telescope Systems_ button in the _Telescope Slewing_ block. This begins crucial processes, allowing Bifrost to send and receive information from the telescope as well as allowing the hand paddles to control telescope movement. Notice that on the _Telescope Control_ screen, Bifrost is now tracking multiple quantities in the _Telescope Status_ block. Additionally, many of the buttons throughout Bifrost have now be enabled.
+Shown above is the _Initialization_ screen. To initialize the telescope, click the _Initialize Telescope Systems_ button in the _Telescope Slewing_ block. This begins crucial processes, allowing Bifrost to send and receive information from the telescope as well as allowing the hand paddles to control telescope movement (if the telescope key has been turned). Notice that on the _Telescope Control_ screen, Bifrost is now tracking multiple quantities in the _Telescope Status_ block. Additionally, many of the buttons throughout Bifrost have now be enabled. Before moving forward, check the log in the bottom half of the screen to confirm the success of the initialization. Below, the initialization was unsuccessful, as noted in both the log and and the status bar at the bottom of the screen. If this is the case, restart the Bifrost software. Restart Heimdall if the issue persists.
+
+![](http://i.imgur.com/gSt26wV.png)
