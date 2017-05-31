@@ -32,3 +32,7 @@ On boot, you will be greeted with this screen, the _Telescope Control_ tab. Noti
 ### Initializing the Telescope
 
 The first thing that should be done when using the Bifrost software is to initialize the telescope. Click the _Initialization_ tab at the top of the screen to load the _Initialization_ screen, which contains functions necessary for initializing the telescope and it's coordinate systems.
+
+![](http://i.imgur.com/UpZGYiL.png)
+
+Shown above is the _Initialization_ screen. To initialize the telescope, click the _Initialize Telescope Systems_ button in the _Telescope Slewing_ block. This begins crucial processes, allowing Bifrost to send and receive information from the telescope as well as allowing the hand paddles to control telescope movement.
