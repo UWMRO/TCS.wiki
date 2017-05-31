@@ -4,8 +4,7 @@
 
 ## Introduction
 
-
-Before we layout proper use of the software for the observer, it is necessary to communicate the hardware and software needed for correct operation.
+Welcome to the User Manual for the TCC. This manual contains instructions for observer use of the Bifrost software at Manastash Ridge Observatory. The contents of this manual will discuss each feature of the Bifrost software and is ordered as a guide, allowing a new user to walk through correct operation procedures for a typical observing night. Before we layout proper use of the software for the observer, it is necessary to communicate the hardware and software needed for correct operation.
 
 ### Heimdall
 
