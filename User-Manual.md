@@ -1,9 +1,10 @@
 ## Contents
 1. [Introduction](https://github.com/UWMRO/TCC/wiki/User-Manual#introduction)
-1. [Initialization](https://github.com/UWMRO/TCC/wiki/User-Manual#initialization)
+2. [Initialization](https://github.com/UWMRO/TCC/wiki/User-Manual#initialization)
     * [Launching the Bifrost Software](https://github.com/UWMRO/TCC/wiki/User-Manual#launching-the-bifrost-software)
     * [Initializing the Telescope](https://github.com/UWMRO/TCC/wiki/User-Manual#initializing-the-telescope)
     * [Synchronizing Telescope Coordinates](https://github.com/UWMRO/TCC/wiki/User-Manual#synchronizing-telescope-coordinates)
+3. [Target Selection](https://github.com/UWMRO/TCC/wiki/User-Manual#target-selection)
 
 
 ## Introduction
@@ -48,3 +49,5 @@ Shown above is the _Initialization_ screen. To initialize the telescope, click t
 When the telescope is turned on, it reports by default that it is at Zenith (Pointing straight up, where Right Ascension is the Local Sidereal Time and Declination is the Latitude of Manastash Ridge Observatory). If the telescope is not actually at Zenith, any telescope slew is dangerous as the telescope will incorrectly compute the RA and DEC it needs to move to. Thus, before using the telescope, it is important to synchronize the telescopes reported position with its physical position. This is in the _Telescope Coordinates_ block in the top right of the _Initialization_ screen. _Update Telescope Coordinates_ will set the telescopes measure of its RA and DEC to the values entered in the RA and DEC fields above. If the telescope was off-zenith when Bifrost was launched, the user could enter in the actual RA and DEC of the telescope and click _Update Telescope Coordinates_ to synchronize the telescope coordinates with the physical position of the telescope. However, it is **strongly** recommended to always synchronize the telescope coordinates when the telescope is pointed at Zenith. There are multiple reasons for this, but in general this is a safer and more reliable way to assure that the telescope is correctly reporting its current physical position. To do this, move the telescope up to Zenith visually, using the bubble level, the hand paddle and/or the software jog buttons on the _Telescope Control_ screen. When the bubble level is roughly centered, the telescope is ready to be told it's at Zenith. Press the _Load Zenith Coordinates_ button to populate the coordinate fields with the current coordinates of Zenith. Note that LST is the current Local Sidereal Time. Press _Update Telescope Coordinates_ to assert that the current position of the telescope is Zenith.
 
 NOTE: A quirk of this particular function is that "Zenith" in the NAME field will use a different driver command, so if one were to put "Zenith" and a random RA and DEC, the telescope would be synchronized with Zenith. As another caution for synchronizing off-axis, be sure to change the name from Zenith if you plan to do so.
+
+## Target Selection
