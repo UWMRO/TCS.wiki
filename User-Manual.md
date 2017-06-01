@@ -5,6 +5,7 @@
     * [Initializing the Telescope](https://github.com/UWMRO/TCC/wiki/User-Manual#initializing-the-telescope)
     * [Synchronizing Telescope Coordinates](https://github.com/UWMRO/TCC/wiki/User-Manual#synchronizing-telescope-coordinates)
 3. [Target Selection](https://github.com/UWMRO/TCC/wiki/User-Manual#target-selection)
+    * [Reading and Writing Target Lists](https://github.com/UWMRO/TCC/wiki/User-Manual#reading-and-writing-target-lists)
 
 
 ## Introduction
@@ -57,3 +58,6 @@ NOTE: A quirk of this particular function is that "Zenith" in the NAME field wil
 Bifrost features a full observing suite, allowing the user to store and generate plots of potential observing targets. This observing suite is contained in the _Target List_ screen, shown below. While containing many optional support features such as finder charts and airmass curves, the _Target List_ also contains functions necessary for slewing and pointing.
 
 ![](http://i.imgur.com/uNtxvOg.png)
+
+### Reading and Writing Target Lists
+
