@@ -53,3 +53,7 @@ To do this, move the telescope up to Zenith visually, using the bubble level, th
 NOTE: A quirk of this particular function is that "Zenith" in the NAME field will use a different driver command, so if one were to put "Zenith" and a random RA and DEC, the telescope would be synchronized with Zenith. As another caution for synchronizing off-axis, be sure to change the name from Zenith if you plan to do so.
 
 ## Target Selection
+
+Bifrost features a full observing suite, allowing the user to store and generate plots of potential observing targets. This observing suite is contained in the _Target List_ screen, shown below. While containing many optional support features such as finder charts and airmass curves, the _Target List_ also contains functions necessary for slewing and pointing.
+
+![](http://i.imgur.com/uNtxvOg.png)
