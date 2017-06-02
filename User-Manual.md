@@ -61,3 +61,9 @@ Bifrost features a full observing suite, allowing the user to store and generate
 
 ### Reading and Writing Target Lists
 
+One of the most useful features of Bifrost is the ability to store and load "Target Lists". Target lists are collections of objects with their relevant observing information. These target lists are held in the _targetlists_ folder on the Desktop. A target list is a semi-colon separated file in order Object Name;RA;DEC;Coordinate Epoch;V-mag.. For example, look at _pointing_stars.txt_,a list containing popular stars to point on from MRO shown below.
+
+    Vega;18h36m56.33635s;+38d47m01.2802s;J2000;0.03
+    Arcturus;14h15m39.67207s;+19d10m56.6730s;J2000;-0.05
+
+
