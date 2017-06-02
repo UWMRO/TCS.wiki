@@ -9,6 +9,8 @@
     * [Observation Planning](https://github.com/UWMRO/TCC/wiki/User-Manual#observation-planning)
     * [Selecting a Target](https://github.com/UWMRO/TCC/wiki/User-Manual#selecting-a-target)
 4. [Observing a Target](https://github.com/UWMRO/TCC/wiki/User-Manual#observing-a-target)
+    * [Calibration Images](https://github.com/UWMRO/TCC/wiki/User-Manual#calibration-images)
+    * [Tracking](https://github.com/UWMRO/TCC/wiki/User-Manual#tracking)
 
 
 ## Introduction
@@ -98,3 +100,10 @@ The final plot is contained in the _Load Finder Chart_ button. This button loads
 When a target on the target list is ready to be observed by the user, the user may select the target from the list and click _Select Target_ to notify Bifrost that this is the intended observing target. This pushes the target information to the _Telescope Status_ screen in the _Current Target_ block. Additionally, it stores the target coordinates for pointing. It is possible to select an observing target manually by entering its information into the _Current Target_ block, however, this is discouraged as it locks out the ability to point and removes the feedback metrics that storing the target in the target list provides. When a target has been selected, the status log will mention that the selected target is now the "Current Target".
 
 ## Observing a Target
+
+### Calibration Images
+
+As a quick aside, much of taking calibration images is discussed in the Evora documentation. However, there is some involvement with the telescope for certain calibration images like dome flats and sky flats. When needing to move the telescope for flats, use either the dome paddle in "Slew" mode or the software Jog buttons on the _Telescope Control_ screen. Follow the MRO checklist for procedural discussion of how this fits into a typical observing night.
+
+### Tracking
+
