@@ -6,6 +6,7 @@
     * [Synchronizing Telescope Coordinates](https://github.com/UWMRO/TCC/wiki/User-Manual#synchronizing-telescope-coordinates)
 3. [Target Selection](https://github.com/UWMRO/TCC/wiki/User-Manual#target-selection)
     * [Reading and Writing Target Lists](https://github.com/UWMRO/TCC/wiki/User-Manual#reading-and-writing-target-lists)
+    * [Observation Planning](https://github.com/UWMRO/TCC/wiki/User-Manual#observation-planning)
 
 
 ## Introduction
