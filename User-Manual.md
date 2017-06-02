@@ -66,4 +66,6 @@ One of the most useful features of Bifrost is the ability to store and load "Tar
     Vega;18h36m56.33635s;+38d47m01.2802s;J2000;0.03
     Arcturus;14h15m39.67207s;+19d10m56.6730s;J2000;-0.05
 
+To read in _pointing_stars.txt_ to the Bifrost Target List. Type in "pointing_stars.txt" in the _Object List File Name_ field and press _Retrieve List_.
 
+![](http://i.imgur.com/U6x0HBb.png)
