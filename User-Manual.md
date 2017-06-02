@@ -76,3 +76,18 @@ The information for Vega and Arcturus listed above is now displayed in Bifrost. 
 Target lists can also be written by the observer. The first method is to manually write a text file in the format shown above and drop it into the "targetlists" folder on the desktop. Then, the target list can be retrieved in the same manner as _pointing_stars.txt_. The second method is to "Export" the current target list. This allows the user to store the current list of objects in a text file that can be retrieved through _Retrieve List_. When the user presses the _Export List_ button, Bifrost opens a second window that prompts the user for a file name and directory. After these fields have been specified, the user can then enter the specified file name to retrieve the list of targets written into the file at the time of export.
 
 ## Observation Planning
+
+Bifrost is fully integrated with the Astropy-affiliated package Astroplan. The user has a selection of useful plots available for any given target on the target list. For any of these plots, the user must first select the target they wish to plot (highlighting it), and then click one of the three green plot buttons.
+
+The first of these buttons is the _Plot Target_ button. As it is up right now, we'll take a look at the Crab Nebula (NGC 1952) with each of these plots. Shown below, the Altitude-Azimuth position of the target is plotted. The red dot is the current position of NGC 1952, and the black dots represent the trajectory of NGC 1952 over the next 8 hours in hour increments.
+
+![Position Plot](http://i.imgur.com/PJy5QAq.png)
+
+The next plot is the _Airmass Curve_ button. While each target has a real-time value associated with its airmass in the target list, it is useful to be able to see how a targets airmass will change over the rest of the observing night. The "Airmass Curve", shown below, plots the selected targets airmass over the next 8 hours. There are horizontal lines detailing relevant airmass quality thresholds, however, it is useful to keep in mind that the physical horizon limit of the telescope itself (at 20 degrees above the horizon) limits the observable airmass to anything under ~1.6.
+
+![Airmass Curve](http://i.imgur.com/qSUKsFk.png)
+
+The final plot is contained in the _Load Finder Chart_ button. This button loads a 18' by 18' finder chart (note that this is twice the radius of the Evora science camera field at 9' by 9') of the target, shown below for NGC 1952. An important note for this function is that it is semi-unstable as of v1.0. It is possible that on clicking _Load Finder Chart_ that the Astroplan function will fail to initialize a download. There is a 20 second timeout associated with downloads that should allow a second attempt, but if you have issues with getting this to work, either restart Bifrost or seek finder charts online.
+
+![Finder Chart](http://i.imgur.com/NbkCDX8.png)
+
