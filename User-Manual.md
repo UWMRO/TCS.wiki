@@ -77,7 +77,7 @@ The information for Vega and Arcturus listed above is now displayed in Bifrost. 
 
 Target lists can also be written by the observer. The first method is to manually write a text file in the format shown above and drop it into the "targetlists" folder on the desktop. Then, the target list can be retrieved in the same manner as _pointing_stars.txt_. The second method is to "Export" the current target list. This allows the user to store the current list of objects in a text file that can be retrieved through _Retrieve List_. When the user presses the _Export List_ button, Bifrost opens a second window that prompts the user for a file name and directory. After these fields have been specified, the user can then enter the specified file name to retrieve the list of targets written into the file at the time of export.
 
-## Observation Planning
+### Observation Planning
 
 Bifrost is fully integrated with the Astropy-affiliated package Astroplan. The user has a selection of useful plots available for any given target on the target list. For any of these plots, the user must first select the target they wish to plot (highlighting it), and then click one of the three green plot buttons.
 
@@ -93,8 +93,8 @@ The final plot is contained in the _Load Finder Chart_ button. This button loads
 
 ![Finder Chart](http://i.imgur.com/NbkCDX8.png)
 
-## Selecting a Target
+### Selecting a Target
 
 When a target on the target list is ready to be observed by the user, the user may select the target from the list and click _Select Target_ to notify Bifrost that this is the intended observing target. This pushes the target information to the _Telescope Status_ screen in the _Current Target_ block. Additionally, it stores the target coordinates for pointing. It is possible to select an observing target manually by entering its information into the _Current Target_ block, however, this is discouraged as it locks out the ability to point and removes the feedback metrics that storing the target in the target list provides. When a target has been selected, the status log will mention that the selected target is now the "Current Target".
 
-### Observing a Target
+## Observing a Target
