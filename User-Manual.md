@@ -7,6 +7,7 @@
 3. [Target Selection](https://github.com/UWMRO/TCC/wiki/User-Manual#target-selection)
     * [Reading and Writing Target Lists](https://github.com/UWMRO/TCC/wiki/User-Manual#reading-and-writing-target-lists)
     * [Observation Planning](https://github.com/UWMRO/TCC/wiki/User-Manual#observation-planning)
+    * [Selecting a Target](https://github.com/UWMRO/TCC/wiki/User-Manual#selecting-a-target)
 
 
 ## Introduction
@@ -91,3 +92,6 @@ The final plot is contained in the _Load Finder Chart_ button. This button loads
 
 ![Finder Chart](http://i.imgur.com/NbkCDX8.png)
 
+## Selecting a Target
+
+When a target on the target list is ready to be observed by the user, the user may select the target from the list and click _Select Target_ to notify Bifrost that this is the intended observing target. This pushes the target information to the _Telescope Status_ screen in the _Current Target_ block. Additionally, it stores the target coordinates for pointing. It is possible to select an observing target manually by entering its information into the _Current Target_ block, however, this is discouraged as it locks out the ability to point and removes the feedback metrics that storing the target in the target list provides. When a target has been selected, the status log will mention that the selected target is now the "Current Target".
