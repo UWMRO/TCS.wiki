@@ -69,3 +69,9 @@ One of the most useful features of Bifrost is the ability to store and load "Tar
 To read in _pointing_stars.txt_ to the Bifrost Target List. Type in "pointing_stars.txt" in the _Object List File Name_ field and press _Retrieve List_.
 
 ![](http://i.imgur.com/U6x0HBb.png)
+
+The information for Vega and Arcturus listed above is now displayed in Bifrost. Objects can also be added manually to the target list through the Name, RA, DEC, EPOCH, and V Mag fields to the right of the screen. RA and DEC can be entered as hh:mm:ss dd:mm:ss, xxhxxmxxs +xxdxxmxxs, or even galactic coordinates where galactic longitude is added in the RA field and galactic latitude is entered in the DEC field. Be sure when entering information into the EPOCH field that you enter the correct epoch identifier ('J'2000 vs 'J'1975 vs 'B'1950). To add a target manually, press _Add to List_ once all fields have been filled out. Additionally, objects can be removed from the list by clicking on an object (highlighting it) and pressing _Remove Selected from List_.
+
+Target lists can also be written by the observer. The first method is to manually write a text file in the format shown above and drop it into the "targetlists" folder on the desktop. Then, the target list can be retrieved in the same manner as _pointing_stars.txt_. The second method is to "Export" the current target list. This allows the user to store the current list of objects in a text file that can be retrieved through _Retrieve List_. When the user presses the _Export List_ button, Bifrost opens a second window that prompts the user for a file name and directory. After these fields have been specified, the user can then enter the specified file name to retrieve the list of targets written into the file at the time of export.
+
+## Observation Planning
