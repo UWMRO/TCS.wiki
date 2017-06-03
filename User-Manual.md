@@ -118,7 +118,7 @@ Many functions that request the telescope to move, such as slewing, jogging and 
 
 ### Slewing
 
-Once a target has been selected from the target list, it's information is added to the _Current Target_ block on the _Telescope Control_ screen. Before slewing, make sure that tracking has been enabled and **make sure that you have properly synchronized telescope coordinates**.
+Once a target has been selected from the target list, its information is added to the _Current Target_ block on the _Telescope Control_ screen. Before slewing, make sure that tracking has been enabled and **make sure that you have properly synchronized telescope coordinates**.
 
 To slew the telescope to the target, press _Start Slew_. When slewing, the _Start Slew_ button changes to "Stop Slew". If you need to stop the slew for any reason, pressing _Stop Slew_ will halt the telescope and maintain coordinate synchronization. This allows the user to slew to another desired target without any preparation. Note that the tracking and jogging buttons become unavailable during the slew. 
 
