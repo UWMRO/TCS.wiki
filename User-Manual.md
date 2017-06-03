@@ -67,6 +67,10 @@ NOTE: A quirk of this particular function is that "Zenith" in the NAME field wil
 
 ### Cover Position & Parking
 
+At MRO, there is a specially defined Altitude-Azimuth position called "Cover Position". It is the position with which an observer can remove and reapply the physical cover on the telescope and the finder scope. In order to slew to Cover Position, make sure that you have first synchronized telescope coordinates. Then press _Slew to Cover Position_ in the _Initialization_ tab. The telescope will move towards the location of the stairs in the dome and stop near the horizon limit.
+
+The other specially defined position is "Parked", or at Zenith. When the user has synchronized telescope coordinates, they may press _Park Telescope_ to return the telescope to the "Parked" position. The observer should always do at the end of the observing night.
+
 ## Target Selection
 
 Bifrost features a full observing suite, allowing the user to store and generate plots of potential observing targets. This observing suite is contained in the _Target List_ screen, shown below. While containing many optional support features such as finder charts and airmass curves, the _Target List_ also contains functions necessary for slewing and pointing.
