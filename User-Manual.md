@@ -107,3 +107,4 @@ As a quick aside, much of taking calibration images is discussed in the Evora do
 
 ### Tracking
 
+When preparing to slew to a target, the first thing the user should do is enable "Tracking". Tracking allows the telescope to slowly move with the sky, keeping a desired target in the field of view. Tracking by default is set to the standard sidereal rate of 15.04108 deg/hr.
