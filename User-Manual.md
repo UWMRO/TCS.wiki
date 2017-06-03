@@ -11,6 +11,9 @@
 4. [Observing a Target](https://github.com/UWMRO/TCC/wiki/User-Manual#observing-a-target)
     * [Calibration Images](https://github.com/UWMRO/TCC/wiki/User-Manual#calibration-images)
     * [Tracking](https://github.com/UWMRO/TCC/wiki/User-Manual#tracking)
+    * [Slewing](https://github.com/UWMRO/TCC/wiki/User-Manual#slewing)
+    * [Pointing](https://github.com/UWMRO/TCC/wiki/User-Manual#slewing)
+
 
 
 ## Introduction
@@ -112,4 +115,14 @@ When preparing to slew to a target, the first thing the user should do is enable
 To enable "Tracking", press the _Start Tracking_ button on the _Telescope Control_ screen. When pressed, the button will change color and its label will change to "Stop Tracking". When tracking, the _Tracking_ field on the status bar at the bottom of the screen will read "True" and the RA field of the _TCC Status_ block should stabilize, meaning that as it updates every second it should read a consistent RA (with some minor fluctuations). Pressing _Stop Tracking_ will disable tracking and restore the button to its original state.
 
 Many functions that request the telescope to move, such as slewing, jogging and hand paddle input, will disable tracking for the duration of the move and re-enable it when available. While unlikely, there is a possibility that Bifrost will fail to properly re-enable tracking, even if the interface shows that it is. The way to diagnose this is to monitor the RA field of the _TCC Status_ block for a few seconds after telescope movement has concluded to see if the RA stays consistent or if it is drifting. If it is drifting (ticking up every second), disable and re-enable tracking. This should be resolved in v1.0, but it is good practice to visually confirm that tracking is on after each slew to ensure the least issues.
+
+### Slewing
+
+Once a target has been selected from the target list, it's information is added to the _Current Target_ block on the _Telescope Control_ screen. Before slewing, make sure that tracking has been enabled and **make sure that you have properly synchronized telescope coordinates**.
+
+To slew the telescope to the target, press _Start Slew_. When slewing, the _Start Slew_ button changes to "Stop Slew". If you need to stop the slew for any reason, pressing _Stop Slew_ will halt the telescope and maintain coordinate synchronization. This allows the user to slew to another desired target without any preparation. Note that the tracking and jogging buttons become unavailable during the slew. 
+
+As mentioned in the tracking section, tracking is disabled during a slew. In order to correct for the distance moved by the target during the slewing period, Bifrost utilizes a "Secondary Slew" technique. This means that, once the slew has completed, Bifrost will auto-request a second slew to the target. To the user, this will appear as a flicker of the _Stop Slew_ Button as it flips from finishing the slew to starting a new slew. When the full slew routine is complete, the _Stop Slew_ button will change to "Start Slew" and the user will have control over tracking and jogging.
+
+### Pointing 
 
