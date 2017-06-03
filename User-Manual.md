@@ -13,6 +13,7 @@
     * [Tracking](https://github.com/UWMRO/TCC/wiki/User-Manual#tracking)
     * [Slewing](https://github.com/UWMRO/TCC/wiki/User-Manual#slewing)
     * [Pointing](https://github.com/UWMRO/TCC/wiki/User-Manual#slewing)
+    * [Focusing](https://github.com/UWMRO/TCC/wiki/User-Manual#focusing)
 
 
 
@@ -126,3 +127,4 @@ As mentioned in the tracking section, tracking is disabled during a slew. In ord
 
 ### Pointing 
 
+### Focusing
