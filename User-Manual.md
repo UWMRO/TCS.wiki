@@ -12,7 +12,7 @@
     * [Calibration Images](https://github.com/UWMRO/TCC/wiki/User-Manual#calibration-images)
     * [Tracking](https://github.com/UWMRO/TCC/wiki/User-Manual#tracking)
     * [Slewing](https://github.com/UWMRO/TCC/wiki/User-Manual#slewing)
-    * [Pointing](https://github.com/UWMRO/TCC/wiki/User-Manual#slewing)
+    * [Pointing](https://github.com/UWMRO/TCC/wiki/User-Manual#pointing)
     * [Focusing](https://github.com/UWMRO/TCC/wiki/User-Manual#focusing)
 
 
