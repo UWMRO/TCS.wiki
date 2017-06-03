@@ -142,3 +142,7 @@ To accomplish this in Bifrost, load in _pointing_stars.txt_ on the _Target List_
 If you are having trouble finding your pointing star, ensure you have the correct coordinates. If you do, consider re-zenithing the telescope. This can be done quickly using the _Park Telescope_ button on the _Initialization_ screen provided you initially synchronized telescope coordinates.
 
 ### Focusing
+
+Currently, Bifrost supports "Relative" Focusing. When the user initializes telescope systems, the Focus field in the _TCC Status_ block is set to 0.0. Relative focusing means that this value of 0.0 is not the physical position of the telescope focus axis. Rather, it is just the offset of the focus axis from the focus position when the user initialized the telescope system. Focusing is handled through the _Focus_ block on the _Telescope Control_ tab. The _Increment Positive_ and _Increment Negative_ buttons add or subtract 1500 from the user-editable focus field. When the desired focus increment is in the focus field, press _Move Relative_ to move the focus axis of the telescope in the desired direction.
+
+As a general note about focusing, at MRO focusing is handled manually with IRAF. Assess the moffat PSF of a star in the field of an Evora exposure and try to minimize it through successive relative movements of the focus axis. When a local minimum of moffat PSF is reached (a positive or negative increment from this focus point worsens the moffat PSF), the telescope has been properly focused.
