@@ -4,7 +4,7 @@
     * [Launching the Bifrost Software](https://github.com/UWMRO/TCC/wiki/User-Manual#launching-the-bifrost-software)
     * [Initializing the Telescope](https://github.com/UWMRO/TCC/wiki/User-Manual#initializing-the-telescope)
     * [Synchronizing Telescope Coordinates](https://github.com/UWMRO/TCC/wiki/User-Manual#synchronizing-telescope-coordinates)
-    * [Cover Position & Parking](https://github.com/UWMRO/TCC/wiki/User-Manual#cover-position-&-Parking)
+    * [Cover Position & Parking](https://github.com/UWMRO/TCC/wiki/User-Manual#cover-position--parking)
 3. [Target Selection](https://github.com/UWMRO/TCC/wiki/User-Manual#target-selection)
     * [Reading and Writing Target Lists](https://github.com/UWMRO/TCC/wiki/User-Manual#reading-and-writing-target-lists)
     * [Observation Planning](https://github.com/UWMRO/TCC/wiki/User-Manual#observation-planning)
