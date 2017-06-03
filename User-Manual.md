@@ -4,6 +4,7 @@
     * [Launching the Bifrost Software](https://github.com/UWMRO/TCC/wiki/User-Manual#launching-the-bifrost-software)
     * [Initializing the Telescope](https://github.com/UWMRO/TCC/wiki/User-Manual#initializing-the-telescope)
     * [Synchronizing Telescope Coordinates](https://github.com/UWMRO/TCC/wiki/User-Manual#synchronizing-telescope-coordinates)
+    * [Cover Position & Parking](https://github.com/UWMRO/TCC/wiki/User-Manual#cover-position-&-Parking)
 3. [Target Selection](https://github.com/UWMRO/TCC/wiki/User-Manual#target-selection)
     * [Reading and Writing Target Lists](https://github.com/UWMRO/TCC/wiki/User-Manual#reading-and-writing-target-lists)
     * [Observation Planning](https://github.com/UWMRO/TCC/wiki/User-Manual#observation-planning)
@@ -61,6 +62,8 @@ When the telescope is turned on, it reports by default that it is at Zenith (Poi
 To do this, move the telescope up to Zenith visually, using the bubble level, the hand paddle and/or the software jog buttons on the _Telescope Control_ screen. When the bubble level is roughly centered, the telescope is ready to be told it's at Zenith. Press the _Load Zenith Coordinates_ button to populate the coordinate fields with the current coordinates of Zenith. Note that LST is the current Local Sidereal Time. Press _Update Telescope Coordinates_ to assert that the current position of the telescope is Zenith.
 
 NOTE: A quirk of this particular function is that "Zenith" in the NAME field will use a different driver command, so if one were to put "Zenith" and a random RA and DEC, the telescope would be synchronized with Zenith. As another caution for synchronizing off-axis, be sure to change the name from Zenith if you plan to do so.
+
+### Cover Position & Parking
 
 ## Target Selection
 
