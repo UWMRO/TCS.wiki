@@ -16,6 +16,6 @@ sudo apt-get install python-astroplan
 sudo apt-get install python-twisted
 sudo apt-get install python-astroquery
 
-/TCC$ mkdir logs
-/TCC$ tccv3.py
+mkdir logs
+python tccv3.py
 ```
