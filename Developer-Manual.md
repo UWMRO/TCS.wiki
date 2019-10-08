@@ -1,7 +1,9 @@
+The telescope control system (TCS) depends on Bifrost, a GUI written in python, and TelescopeServer (C++), which runs the motion control board that is the hardware interface to the telescope. Our motion control board is manufactured by PMC Corp and requires their Motion Control Application Programming Interface (MCAPI). 
 
-## Try it!
+Bifrost is typically started by a short shell script, TCS/Bifrost/Bifrost_Bash.sh, that ensures that TelescopeServer isn't already running. If it isn't, Bifrost (actually TCS/Bifrost/tccv3.py) initializes and starts TCS/TelescopeServer/TelescopeServer as a subprocess.
 
-On Ubuntu 17.10:
+On Ubuntu 17.10, here is how to install all of Bifrost's dependancies.
+
 ```
 sudo git clone https://github.com/UWMRO/TCC.git
 
@@ -19,3 +21,5 @@ sudo apt-get install python-astroquery
 mkdir logs
 python tccv3.py
 ```
+
+Oliver has started to look at running TelescopeServer on machines with no telescope attached, for testing!
