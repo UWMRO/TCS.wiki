@@ -23,4 +23,4 @@ python tccv3.py
 ```
 
 tccv3.py should run fine away from MRO if self.at_mro is set to false.
-Oliver has started to look at running TelescopeServer on machines with no telescope attached, for testing!
+Oliver has started to look at running TelescopeServer on machines with no telescope attached.
