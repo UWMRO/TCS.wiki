@@ -1,4 +1,4 @@
-The telescope control system (TCS) depends on Bifrost, a GUI written in python, and TelescopeServer (C++), which runs the motion control board that is the hardware interface to the telescope. Our motion control board is manufactured by PMC Corp and requires their Motion Control Application Programming Interface (MCAPI). 
+The telescope control system (TCS) is composed of two main pieces of software: Bifrost (the GUI, written in python) and TelescopeServer (C++), which runs the motion control board that is the hardware interface to the telescope. Our motion control board is manufactured by PMC Corp and requires their Motion Control Application Programming Interface (MCAPI). 
 
 Bifrost is typically started by a short shell script, Bifrost/Bifrost_Bash.sh, that ensures that TelescopeServer isn't already running. If it isn't, Bifrost (actually Bifrost/tccv3.py) initializes and starts TelescopeServer/TelescopeServer as a subprocess.
 
