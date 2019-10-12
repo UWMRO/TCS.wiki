@@ -23,5 +23,4 @@ python tccv3.py
 ```
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Pheonix and represents a major overhaul of the package.
 
-tccv3.py should run fine away from MRO if self.at_mro is set to false.
-Oliver has started to look at running TelescopeServer on machines with no telescope attached.
+tccv3.py should run fine, but Oliver has started to look at running TelescopeServer on machines with no telescope attached.
