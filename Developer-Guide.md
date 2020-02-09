@@ -4,8 +4,7 @@ The user interface to the TCS is Bifrost, a GUI built in Python 2.7 sends comman
 
 These commands are received by the TelescopeServer, C++ software that interprets these commands  and sends them to motion control board manufactured by PMC Corp, controlled by their Motion Control Application Programming Interface (MCAPI). The board controls the three axes of the telescope (RA and Dec servo motors, and a focus stepper motor) as well as monitors both paddles. TelescopeServer it distributes time and axis position to other programs via a logfile. Note that the current MCAPI drivers do not work on linux kernel >=4.0, Heimdall is configured to boot linux kernel 3.3.
 
-The TelescopePi is physically mounted to the telescope and controls the filter wheel and (soon) various other telescope functions. It runs:
-- TelescopeServer.py: Receives (via TCP) and interprets commands from the camera control software
+The TelescopePi is physically mounted to the telescope and controls the filter wheel and (soon) various other telescope functions. The software, TelescopeServer.py, receives (via TCP) and interprets commands from the camera control software, Evora.
 
 The Dome paddle is an X-box controller that wirelessly communicates to an Arduino, which switches the existing low-voltage circuits.
 
