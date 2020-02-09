@@ -30,7 +30,7 @@ mkdir logs
 ```
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Phoenix and represents a major overhaul of the package.
 
-### Other software:
+#### Old Software
 
 - bct: Initial try at creating a Telescope Server by swigging the MCAPI and using INDI to communicate with it
 - bct_sim: Attempt to create a dummy telescope from bct files
