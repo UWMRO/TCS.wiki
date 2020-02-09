@@ -8,7 +8,7 @@ The TelescopePi is physically mounted to the telescope and controls the filter w
 
 The Dome paddle is an X-box controller that wirelessly communicates to an Arduino, which switches the existing low-voltage circuits.
 
-#### Installation
+### Installation
 
 On Ubuntu 17.10, here is how to install all of Bifrost's dependencies.
 
@@ -30,7 +30,7 @@ mkdir logs
 ```
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Phoenix and represents a major overhaul of the package.
 
-#### Old Software
+### Old Software
 
 - bct: Initial try at creating a Telescope Server by swigging the MCAPI and using INDI to communicate with it
 - bct_sim: Attempt to create a dummy telescope from bct files
