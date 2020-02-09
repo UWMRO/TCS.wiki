@@ -1,8 +1,10 @@
-The telescope control system (TCS) is composed of two main pieces of software: Bifrost (the GUI, written in python) and TelescopeServer (C++), which runs the motion control board that is the hardware interface to the telescope. Our motion control board is manufactured by PMC Corp and requires their Motion Control Application Programming Interface (MCAPI). 
+The telescope control system (TCS) is composed of a Linux pc that interfaces with the telescope hardware, and a telescope-mounted Raspberry Pi that runs associated systems such as the filter wheel. 
 
-- Bifrost, the GUI, built in Python 2.7, for controlling the primary Ritchey-Chretien Telescope. This GUI is intended to allow control of the telescope as well as a new auto-guiding system being developed for MRO. The new TCC saw first use in Summer 2017.
+The Linux pc contains a motion control board manufactured by PMC Corp, controlled by their Motion Control Application Programming Interface (MCAPI). The board controls the three axes of the telescope (RA, Dec, and focus) as well as monitors both paddles. The pc runs two main pieces of software: Bifrost, the GUI, built in Python 2.7.
+- TelescopeServer, (C++) software that interprets commands from Bifrost and sends them to motor control board that communicates with the telescope hardware. Additionally, it distributes time and axis position via a logfile.
+
+The 
 - TelescopePi, software for the Telescope-mounted Raspberry Pi that controls the filter wheel and (soon) various other telescope functions. 
-- TelescopeServer, software that interprets commands from Bifrost and sends them to motor control board that communicates with the telescope hardware.
 
 Bifrost is typically started by a short shell script, Bifrost/Bifrost_Bash.sh, that ensures that TelescopeServer isn't already running. If it isn't, Bifrost (actually Bifrost/tccv3.py) initializes and starts TelescopeServer/TelescopeServer as a subprocess.
 
