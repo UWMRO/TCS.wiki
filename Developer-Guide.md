@@ -1,10 +1,11 @@
 The telescope control system (TCS) is composed of a Linux pc that interfaces with the telescope hardware, and a telescope-mounted Raspberry Pi that runs associated systems such as the filter wheel. 
 
-The Linux pc contains a motion control board manufactured by PMC Corp, controlled by their Motion Control Application Programming Interface (MCAPI). The board controls the three axes of the telescope (RA, Dec, and focus) as well as monitors both paddles. The pc runs two main pieces of software: Bifrost, the GUI, built in Python 2.7.
-- TelescopeServer, (C++) software that interprets commands from Bifrost and sends them to motor control board that communicates with the telescope hardware. Additionally, it distributes time and axis position via a logfile.
+The Linux pc contains a motion control board manufactured by PMC Corp, controlled by their Motion Control Application Programming Interface (MCAPI). The board controls the three axes of the telescope (RA, Dec, and focus) as well as monitors both paddles. The pc runs two main pieces of software: 
+- Bifrost: the GUI, built in Python 2.7 sends commands to the telescope via TCP.
+- TelescopeServer: (C++) software that receives and interprets commands from Bifrost, and sends them to motor control board that communicates with the telescope hardware. Additionally, it distributes time and axis position to other programs via a logfile.
 
-The 
-- TelescopePi, software for the Telescope-mounted Raspberry Pi that controls the filter wheel and (soon) various other telescope functions. 
+The TelescopePi is physically mounted to the telescope and controls the filter wheel and (soon) various other telescope functions. It runs:
+- TelescopeServer.py: Receives (via TCP) and interprets commands from the camera control software.
 
 Bifrost is typically started by a short shell script, Bifrost/Bifrost_Bash.sh, that ensures that TelescopeServer isn't already running. If it isn't, Bifrost (actually Bifrost/tccv3.py) initializes and starts TelescopeServer/TelescopeServer as a subprocess.
 
@@ -29,4 +30,3 @@ python tccv3.py
 ```
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Pheonix and represents a major overhaul of the package.
 
-tccv3.py should run fine, but Oliver has started to look at running TelescopeServer on machines with no telescope attached.
