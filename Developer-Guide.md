@@ -35,7 +35,7 @@ sudo apt-get install python-astroquery
 
 mkdir logs
 ```
-Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Pheonix and represents a major overhaul of the package.
+Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Phoenix and represents a major overhaul of the package.
 
 ### Running It
 
