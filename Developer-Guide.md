@@ -1,6 +1,6 @@
 The telescope control system (TCS) hardware is composed of a Linux PC that interfaces with the telescope hardware  and a telescope-mounted Raspberry Pi that runs associated systems such as the filter wheel. 
 
-TelescopeServer is C++ software that communicates with a motion control board manufactured by PMC Corp, controlled by their Motion Control Application Programming Interface (MCAPI). The board controls the three axes of the telescope (RA and Dec servo motors, and a focus stepper motor) as well as monitors both paddles. TelescopeServer distributes time and axis position to other programs via a logfile. Note that the current MCAPI drivers do not work on linux kernel >=4.0, Heimdall is configured to boot linux kernel 3.3.
+TelescopeServer is C++ software that communicates with a motion control board manufactured by PMC Corp, controlled by their Motion Control Application Programming Interface (MCAPI). The board controls the three axes of the telescope (RA and Dec servo motors, and a focus stepper motor) and monitors both paddles. TelescopeServer distributes time and axis position to other programs via a logfile. Note that the current MCAPI drivers do not work on linux kernel >=4.0, Heimdall is configured to boot linux kernel 3.3.
 
 The user interface to the TCS is Bifrost, a GUI built in Python 2.7 sends commands to TelescopeServer via TCP. Typically Bifrost is started by a short shell script, Bifrost/Bifrost_Bash.sh, that ensures that TelescopeServer isn't already running. If it isn't, Bifrost (actually Bifrost/tccv3.py) initializes and starts TelescopeServer/TelescopeServer as a subprocess. Otherwise you can start the TelescopeServer, then run tccv3.py.
 
@@ -30,9 +30,8 @@ mkdir logs
 ```
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Phoenix and represents a major overhaul of the package.
 
-### Old Software
+### Unused Software
 
 - bct: Initial try at creating a Telescope Server by swigging the MCAPI and using INDI to communicate with it
 - bct_sim: Attempt to create a dummy telescope from bct files
 - parsercode: Release version of TelescopeServer with additional working files
-- targetlists: Bifrost can read targets from files of this format
