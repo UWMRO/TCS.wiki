@@ -8,12 +8,6 @@ The TelescopePi is physically mounted to the telescope and controls the filter w
 
 The Dome paddle is an X-box controller that wirelessly communicates to an Arduino, which switches the existing low-voltage circuits.
 
-Other directories:
-- bct: Initial try at creating a Telescope Server by swigging the MCAPI and using INDI to communicate with it
-- bct_sim: Attempt to create a dummy telescope from bct files
-- parsercode: Release version of TelescopeServer with additional working files
-- targetlists: Bifrost can read targets from files of this format
-
 ### Installation
 
 On Ubuntu 17.10, here is how to install all of Bifrost's dependencies.
@@ -40,3 +34,9 @@ Note that the old version of wxPython (wxgtk3.0) is required, not the current ve
 
 Typically Bifrost is started by a short shell script, Bifrost/Bifrost_Bash.sh, that ensures that TelescopeServer isn't already running. If it isn't, Bifrost (actually Bifrost/tccv3.py) initializes and starts TelescopeServer/TelescopeServer as a subprocess. Otherwise you can start the TelescopeServer, then run tccv3.py.
 
+#### Other software:
+
+- bct: Initial try at creating a Telescope Server by swigging the MCAPI and using INDI to communicate with it
+- bct_sim: Attempt to create a dummy telescope from bct files
+- parsercode: Release version of TelescopeServer with additional working files
+- targetlists: Bifrost can read targets from files of this format
