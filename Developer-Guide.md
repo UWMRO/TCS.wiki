@@ -1,13 +1,14 @@
-The telescope control system (TCS) is composed of a Linux pc that interfaces with the telescope hardware, and a telescope-mounted Raspberry Pi that runs associated systems such as the filter wheel. 
+The telescope control system (TCS) hardware is composed of a Linux PC that interfaces with the telescope hardware (RA and Dec servo motors, Focus stepper, paddle controllers, etc.) and a telescope-mounted Raspberry Pi that runs associated systems (the filter wheel). 
 
-The Linux pc contains a motion control board manufactured by PMC Corp, controlled by their Motion Control Application Programming Interface (MCAPI). The board controls the three axes of the telescope (RA, Dec, and focus) as well as monitors both paddles. The pc runs two main pieces of software: 
+The Linux PC contains a motion control board manufactured by PMC Corp, controlled by their Motion Control Application Programming Interface (MCAPI). The board controls the three axes of the telescope (RA, Dec, and focus) as well as monitors both paddles. The pc runs two main pieces of software: 
 - Bifrost: the GUI, built in Python 2.7 sends commands to the telescope via TCP.
-- TelescopeServer: (C++) software that receives and interprets commands from Bifrost, and sends them to motor control board that communicates with the telescope hardware. Additionally, it distributes time and axis position to other programs via a logfile.
+- TelescopeServer: (C++) software that receives and interprets commands from Bifrost, and sends them to motor control board that communicates with the telescope hardware. Additionally, it distributes time and axis position to other programs via a logfile. Note that the current MCAPI drivers do not work on linux kernel >=4.0, Heimdall is configured to boot linux kernel 3.3.
 
 The TelescopePi is physically mounted to the telescope and controls the filter wheel and (soon) various other telescope functions. It runs:
 - TelescopeServer.py: Receives (via TCP) and interprets commands from the camera control software.
 
-Bifrost is typically started by a short shell script, Bifrost/Bifrost_Bash.sh, that ensures that TelescopeServer isn't already running. If it isn't, Bifrost (actually Bifrost/tccv3.py) initializes and starts TelescopeServer/TelescopeServer as a subprocess.
+
+### Installation
 
 On Ubuntu 17.10, here is how to install all of Bifrost's dependencies.
 
@@ -26,7 +27,9 @@ sudo apt-get install python-twisted
 sudo apt-get install python-astroquery
 
 mkdir logs
-python tccv3.py
 ```
+Typically Bifrost is typically started by a short shell script, Bifrost/Bifrost_Bash.sh, that ensures that TelescopeServer isn't already running. If it isn't, Bifrost (actually Bifrost/tccv3.py) initializes and starts TelescopeServer/TelescopeServer as a subprocess. python tccv3.py
+
+
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Pheonix and represents a major overhaul of the package.
 
