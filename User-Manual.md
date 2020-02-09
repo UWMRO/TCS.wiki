@@ -20,15 +20,15 @@
 
 ## Introduction
 
-Welcome to the User Manual for the TCC. This manual contains instructions for observer use of the Bifrost software at Manastash Ridge Observatory. The contents of this manual will discuss each feature of the Bifrost software and is ordered as a guide, allowing a new user to walk through correct operation procedures for a typical observing night. Before we layout proper use of the software for the observer, it is necessary to communicate the hardware and software needed for correct operation.
+Welcome to the User Manual for Bifrost, the TCS user interface at Manastash Ridge Observatory. The contents of this manual is ordered as a guide, allowing a new user to walk through correct operation procedures for a typical observing night. Before we layout proper use of the software for the observer, it is necessary to communicate the hardware and software needed for correct operation.
 
 ### Heimdall
 
-The TCC is run on Heimdall, the right-hand computer in the control room. It will only work as intended on Heimdall, as it utilizes the mcapi telescope drivers located on the machine. Note that these drivers do not work on linux kernel >=4.0, Heimdall is configured to boot linux kernel 3.3. In general, Heimdall should be kept on at all times, but in the event of a necessary reboot a click can be heard from the computer rack when the mcapi drivers successfully initialize.
+Bifrost is run on Heimdall, the right-hand computer in the control room. It will only work as intended on Heimdall, as it utilizes the mcapi telescope drivers located on the machine.  In general, Heimdall should be kept on at all times, but in the event of a necessary reboot a click can be heard from the computer rack when the mcapi drivers successfully initialize.
 
 ### Bifrost
 
-The Graphical User Interface for the TCC has been given the name Bifrost. Bifrost will be the primary piece of software discussed in this user manual. It can be booted from Heimdall's Desktop. When booted, Bifrost will attempt to launch the rest of the TCC. This means the user will not usually have to interact with any of the other TCC components during observing, but in the event of complications or crashes Bifrost will usually need to be restarted. A desired feature in the future is to save the observing session so that Bifrost can pick up where it left off prior to a reboot, but for now Bifrost will need to be reinitialized on launch.
+The Graphical User Interface for the TCS has been given the name Bifrost. Bifrost will be the primary piece of software discussed in this user manual. It can be booted from Heimdall's Desktop. When booted, Bifrost will attempt to launch the rest of the TCS. This means the user will not usually have to interact with any of the other TCS components during observing, but in the event of complications or crashes Bifrost will usually need to be restarted. A desired feature in the future is to save the observing session so that Bifrost can pick up where it left off prior to a reboot, but for now Bifrost will need to be reinitialized on launch.
 
 The Bifrost UI has been built with some basic color organization to group buttons by function. All blue buttons will move one or more of the telescope axes (RA, DEC, Focus). All green buttons will bring up a plot. When learning the Bifrost software, mind these colors as they indicate what the button is intended to do. For example, when "focusing" the color scheme helps explain that _Increment Positive_ and _Increment Negative_ do not actually move the telescope focus axis. Only _Move Relative_, which is colored blue, moves the focus axis.
 
@@ -40,7 +40,7 @@ For strict telescope control, Evora has no influence. But for the observer, Evor
 
 ### Launching the Bifrost Software
 
-The TCC/Bifrost environment is booted by clicking the Bifrost icon on the desktop. The software will take a few moments to load, as it starts the TCC server, gives it some grace period to initialize and then connects the Bifrost client to it. If Bifrost does not load when clicking on the icon, chances are another instance of it is running in the background. If the problem persists after confirming no other Bifrost client is active, consider restarting Heimdall.
+The TCS environment is booted by clicking the Bifrost icon on the desktop. The software will take a few moments to load, as it starts the TCS server, gives it some grace period to initialize and then connects the Bifrost client to it. If Bifrost does not load when clicking on the icon, chances are another instance of it is running in the background. If the problem persists after confirming no other Bifrost client is active, consider restarting Heimdall.
 
 ![The Telescope Control Tab](http://i.imgur.com/RS6qFcK.png)
 
