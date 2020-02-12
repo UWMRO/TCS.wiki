@@ -13,7 +13,7 @@ The Dome paddle is an X-box controller that wirelessly communicates to an Arduin
 On Ubuntu 17.10, here is how to install all of Bifrost's dependencies.
 
 ```
-sudo git clone https://github.com/UWMRO/TCC.git
+sudo git clone https://github.com/UWMRO/TCS.git
 
 sudo apt-get install python-wxgtk3.0
 sudo apt-get install python-astropy
