@@ -1,10 +1,8 @@
-The telescope control system (TCS) hardware is composed of a Linux PC that interfaces with the telescope's three drives: RA, Dec, and focus. 
+The Telescope Control System (TCS) hardware is composed of a Linux PC that interfaces with the telescope's three drives: RA, Dec, and focus. 
 
-TelescopeServer is C++ software that communicates with a motion control board manufactured by PMC Corp, controlled by their Motion Control Application Programming Interface (MCAPI). The board controls the three axes of the telescope (RA and Dec servo motors, and a focus stepper motor) and monitors both paddles. TelescopeServer also distributes time and axis position to other programs via a logfile. Note that the current MCAPI drivers do not work on linux kernel >=4.0, Heimdall is configured to boot linux kernel 3.3.
+TC_Server is C++ software that communicates with a motion control board manufactured by PMC Corp, controlled by their Motion Control Application Programming Interface (MCAPI). The board controls the three axes of the telescope (RA and Dec servo motors, and a focus stepper motor) and monitors both paddles. TC_Server also distributes time and axis position to other programs via a logfile. Note that the current MCAPI drivers do not work on linux kernel >=4.0, Heimdall is configured to boot linux kernel 3.3.
 
-The user interface to the TCS is Bifrost, a GUI built in Python 2.7 sends commands to TelescopeServer via TCP. Typically Bifrost is started by a short shell script, Bifrost/Bifrost_Bash.sh, that ensures that TelescopeServer isn't already running. If it isn't, Bifrost (actually Bifrost/tccv3.py) initializes and starts TelescopeServer/TelescopeServer as a subprocess. Otherwise you can start the TelescopeServer, then run tccv3.py.
-
-The TelescopePi is physically mounted to the telescope and controls the filter wheel and (soon) various other telescope functions. It runs TelescopeServer.py, which communicates with the camera control software (Evora) via TCP.
+The user interface to the TCS is Bifrost, a GUI built in Python 2.7 sends commands to TC_Server via TCP. Typically Bifrost is started by a short shell script, Bifrost/Bifrost_Bash.sh, that ensures that TC_Server isn't already running. If it isn't, Bifrost (actually Bifrost/tccv3.py) initializes and starts TC_Server/TC_Server as a subprocess. Otherwise you can start the TC_Server, then run tccv3.py.
 
 The Dome paddle is an X-box controller that wirelessly communicates to an Arduino, which switches the existing low-voltage circuits.
 
@@ -30,8 +28,3 @@ mkdir logs
 ```
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (v4.x) wxPython, which is called Phoenix and represents a major overhaul of the package.
 
-### Unused Software
-
-- bct: Initial try at creating a Telescope Server by swigging the MCAPI and using INDI to communicate with it
-- bct_sim: Attempt to create a dummy telescope from bct files
-- parsercode: Release version of TelescopeServer with additional working files
