@@ -8,7 +8,7 @@ The Dome paddle is an X-box controller that wirelessly communicates to an Arduin
 
 ### Python Dependancies / Installation
 
-Note that the old version of wxPython (wxgtk3.0) is required, not the current version  wxPython (v4.x, or Phoenix--a major overhaul of the package).
+Note that the old version of wxPython (wxgtk3.0) is required, not the current version (wxPython v4.x, or Phoenix--a major overhaul of the package).
 
 ```
 wxgtk3.0
