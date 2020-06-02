@@ -6,7 +6,7 @@ The user interface to the TC_Server is Bifrost, a GUI built in Python 2.7 that s
 
 The Dome paddle is an X-box controller that wirelessly communicates to an Arduino, which switches the existing low-voltage circuits.
 
-### Python Dependancies / Installation
+### Python Dependencies / Installation
 
 Note that the old version of wxPython (wxgtk3.0) is required, not the current version (wxPython v4.x, or Phoenix--a major overhaul of the package).
 
@@ -20,7 +20,7 @@ twisted
 astroquery
 ```
 Pip works for most libraries except: 
-- I haven't tested pip install of wxpython
+- I used apt to install wxpython, haven't tested the pip install
 - matplotlib with python2.7 may fail with the error that it can't find 'py27-backports-functools_lru_cache'. Solution is to:
 ```
 sudo pip2 uninstall backports.functools-lru-cache
