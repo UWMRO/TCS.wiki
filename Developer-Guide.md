@@ -14,7 +14,6 @@ Note that the old version of wxPython (wxgtk3.0) is required, not the current ve
 wxgtk3.0
 astropy (implies numpy)
 ephem
-scipy(maybe? Don't see an import statement)
 matplotlib
 astroplan
 twisted
